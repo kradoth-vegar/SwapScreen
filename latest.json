@@ -1,7 +1,7 @@
 {
-  "version": "3.6.0",
-  "url": "https://raw.githubusercontent.com/kradoth-vegar/SwapScreen/main/releases/SwapScreen-Setup-3.6.0.exe",
-  "sha256": "9cf45c2f401a80535b177e67f20a5a6d12851b34dc4b7cc01a4f2ab6f5a40341",
-  "size": 333662,
-  "notes": "- SwapScreen now updates itself: it checks for new versions and installs them with one click (Settings > Updates, the Home page and the tray menu)\n- Includes Game rules and the performance improvements from 3.5"
+  "version": "3.7.0",
+  "url": "https://raw.githubusercontent.com/kradoth-vegar/SwapScreen/main/releases/SwapScreen-Setup-3.7.0.exe",
+  "sha256": "ad84855e61a5e453a5b3447198e0a5bd920442633d1e2a6d961289edb24fe35b",
+  "size": 337615,
+  "notes": "- Stream Deck support: the new SwapScreen plugin for Stream Deck can switch devices, run scenes, change brightness/volume and turn game rules on/off, with live status on the keys\n- Get the plugin from the SwapScreen page on GitHub"
 }
