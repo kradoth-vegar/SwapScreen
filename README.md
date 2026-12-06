@@ -22,4 +22,17 @@ After installing, SwapScreen updates itself: it checks for new versions and show
 - Keeps the mouse off monitors that show a device
 - Follows monitors that switch input by themselves when a device turns on
 - Scenes (input, brightness, volume, picture mode, HDR), game rules, tray quick panel
-- Stream Deck / macro key commands (`--switch`, `--to-device`, `--to-pc`, `--scene`)
+- Stream Deck plugin with live status, plus macro key commands (`--switch`, `--to-device`, `--to-pc`, `--scene`)
+
+## Stream Deck plugin
+
+**[Download the SwapScreen plugin for Stream Deck](https://raw.githubusercontent.com/kradoth-vegar/SwapScreen/main/streamdeck/SwapScreen.streamDeckPlugin)** – double-click the file to install it. Needs SwapScreen 3.7 or newer and the Stream Deck app 7.1 or newer.
+
+You get four actions in the **SwapScreen** category:
+- **Switch device** – switch a monitor between your PC and a device. The key shows what the monitor shows right now (blue = PC, orange = device).
+- **Run scene** – runs a scene; the key lights up while the scene is active.
+- **Brightness / volume** – up, down or set to a value, per monitor. Hold the key to keep going; the key shows the current level.
+- **Game rule on/off** – turns a game rule on or off; the key shows when the game is running.
+
+If SwapScreen isn't running, pressing a key starts it.
+
