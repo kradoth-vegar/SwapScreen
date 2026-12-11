@@ -6,7 +6,7 @@ SwapScreen switches the monitor's input over DDC/CI, moves your windows to your 
 
 ## Download
 
-**[Download the latest installer](https://raw.githubusercontent.com/kradoth-vegar/SwapScreen/main/releases/SwapScreen-Setup-3.7.0.exe)** – Windows 10 or 11.
+**[Download the latest installer](https://raw.githubusercontent.com/kradoth-vegar/SwapScreen/main/releases/SwapScreen-Setup-3.7.1.exe)** – Windows 10 or 11.
 
 Windows SmartScreen may warn because the installer isn't signed: click **More info → Run anyway**.
 

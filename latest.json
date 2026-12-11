@@ -1,7 +1,7 @@
 {
-  "version": "3.7.0",
-  "url": "https://raw.githubusercontent.com/kradoth-vegar/SwapScreen/main/releases/SwapScreen-Setup-3.7.0.exe",
-  "sha256": "ad84855e61a5e453a5b3447198e0a5bd920442633d1e2a6d961289edb24fe35b",
-  "size": 337615,
-  "notes": "- Stream Deck support: the new SwapScreen plugin for Stream Deck can switch devices, run scenes, change brightness/volume and turn game rules on/off, with live status on the keys\n- Get the plugin from the SwapScreen page on GitHub"
+  "version": "3.7.1",
+  "url": "https://raw.githubusercontent.com/kradoth-vegar/SwapScreen/main/releases/SwapScreen-Setup-3.7.1.exe",
+  "sha256": "b25604c2a6097bd936ae0ed56144fa3f8ff48b09be7aa10ac0ff662ef40f907b",
+  "size": 338189,
+  "notes": "- Mouse lock: with three monitors, the pointer now jumps over the monitor that shows your PS5 (or another device) to the monitor on the other side, instead of stopping at its edge."
 }
