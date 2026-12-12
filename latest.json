@@ -1,7 +1,7 @@
 {
-  "version": "3.7.1",
-  "url": "https://raw.githubusercontent.com/kradoth-vegar/SwapScreen/main/releases/SwapScreen-Setup-3.7.1.exe",
-  "sha256": "b25604c2a6097bd936ae0ed56144fa3f8ff48b09be7aa10ac0ff662ef40f907b",
-  "size": 338189,
-  "notes": "- Mouse lock: with three monitors, the pointer now jumps over the monitor that shows your PS5 (or another device) to the monitor on the other side, instead of stopping at its edge."
+  "version": "3.8.1",
+  "url": "https://raw.githubusercontent.com/kradoth-vegar/SwapScreen/main/releases/SwapScreen-Setup-3.8.1.exe",
+  "sha256": "91827d5ab47be1a1ebbe2320807d8b9f5263e9b3550e8a3fd0f15b1694451349",
+  "size": 339754,
+  "notes": "- When you switch back to the PC, the windows SwapScreen moved off that monitor go back to it (if they're still open and where SwapScreen put them).\n- SwapScreen's own window no longer opens on a monitor that shows your PS5 or another device."
 }
