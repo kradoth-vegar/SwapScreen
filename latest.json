@@ -1,7 +1,7 @@
 {
-  "version": "3.8.2",
-  "url": "https://raw.githubusercontent.com/kradoth-vegar/SwapScreen/main/releases/SwapScreen-Setup-3.8.2.exe",
-  "sha256": "d0e9d3799845d201a1f41d9d5e3fb6f0fb6406a07c00181ffc34b0d92c721274",
-  "size": 340474,
-  "notes": "- Fix: a single wrong input reading from the monitor no longer makes SwapScreen think the device was turned off (windows, main display, mouse lock and Stream Deck flipped back to PC)."
+  "version": "3.9.0",
+  "url": "https://raw.githubusercontent.com/kradoth-vegar/SwapScreen/main/releases/SwapScreen-Setup-3.9.0.exe",
+  "sha256": "60434805535a8060bda4bbfca7bc4c1246fde27cfcbd16362814051ce1ce5321",
+  "size": 341344,
+  "notes": "- New: \"Pause monitor checks (2 min)\" in the tray menu, for monitors that close their own on-screen menu while SwapScreen is running. Switching, scenes and sliders still work while it's paused."
 }
